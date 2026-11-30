@@ -3,8 +3,8 @@ import numpy as np
 
 base = "scan_OMNI_0/"
 
-names = ["_fromhidden_fewshot", "_sum_fewshot", "detailed_fewshot", "_fewshot", "_finetune", "_fromscratch" ]
-fews = ["_fromhidden_fewshot", "_sum_fewshot", "detailed_fewshot", "_fewshot"]
+names = ["_fromhidden_fewshot", "_sum_fewshot", "_detailed_fewshot", "_fewshot", "_finetune", "_fromscratch" ]
+fews = ["_fromhidden_fewshot", "_sum_fewshot", "_detailed_fewshot", "_fewshot"]
 sparse_plt = [0, 1]
 tasks = [ (5,1), (5,5), (20,1), (20,5) ]
 symbol = [ 'o', 'o', 'o', 's', 'd', '^' ]
