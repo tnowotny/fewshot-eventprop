@@ -88,8 +88,8 @@ for i in range(1000):
 mn = np.mean(res)
 std = np.std(res)
 print(f"Euclidean nearest centroid: {mn*100}+/-{std*100}% correct.")
-print(f"output file: {p['NAME']+'detailed_fewshot_results.txt'}")
-f = open(p["NAME"]+"detailed_fewshot_results.txt","a")
+print(f"output file: {p['NAME']+'_detailed_fewshot_results.txt'}")
+f = open(p["NAME"]+"_detailed_fewshot_results.txt","a")
 f.write(f"{p['N_WAY']} {p['K_SHOT']} {mn} {std} ")
 
 #res = []
