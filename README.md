@@ -1,5 +1,5 @@
 # fewshot-eventprop
-Few-shot learning on the Omniglot benchmark with ConvNet4 trained with Eventprop in mlGeNN. 
+Few-shot learning on the Omniglot benchmark with a ConvNet4 architecture trained with Eventprop in mlGeNN. 
 
 This repository contains the code used for the research in the paper "Few-shot learning in sparse-spiking SNNs with Eventprop", Thomas Nowotny, Asil Karatas, Khurshida Patullayeva, Lyazzat Atymtayeva, and James C. Knight, submitted to NICE 2027.
 
